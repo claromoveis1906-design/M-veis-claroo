@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Móveis Usados, Som e Instrumentos Musicais</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f7fb;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #1a2a6c;
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    header h1 { margin: 0; font-size: 2rem; }
+    header p { font-size: 1.1rem; opacity: 0.9; }
+
+    section {
+      padding: 30px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      color: #1a2a6c;
+      margin-bottom: 25px;
+      border-bottom: 2px solid #1a2a6c;
+      padding-bottom: 10px;
+    }
+
+    .grid-produtos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 12px 15px;
+      background: #1a2a6c;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      width: 90%;
+    }
+
+    .btn-whatsapp { background: #25d366; }
+    .btn-som { background: #ff4b2b; } /* Cor de destaque para o setor de som */
+
+    .contact-info {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    footer {
+      background: #1a2a6c;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Móveis Usados em Geral</h1>
+  <p>Som e Instrumentos Musicais em Cascavel</p>
+</header>
+
+<section>
+  <h2>Nossas Ofertas</h2>
+  <div class="grid-produtos">
+    
+    <div class="card">
+      <img src="cama.jpg" alt="Camas e Colchões">
+      <h3>Camas e Colchões</h3>
+      <p>Diversos modelos e tamanhos em ótimo estado.</p>
+      <a class="btn btn-whatsapp" href="https://wa.me/554588040561">Falar com Vendedor</a>
+    </div>
+
+    <div class="card">
+      <img src="mesa.jpg" alt="Mesas e Cadeiras">
+      <h3>Mesas e Cadeiras</h3>
+      <p>Conjuntos completos para sua cozinha ou sala.</p>
+      <a class="btn btn-whatsapp" href="https://wa.me/554588040561">Falar com Vendedor</a>
+    </div>
+
+    <div class="card">
+      <img src="geladeira.jpg" alt="Eletrodomésticos">
+      <h3>Eletrodomésticos</h3>
+      <p>Geladeiras, fogões e micro-ondas revisados.</p>
+      <a class="btn btn-whatsapp" href="https://wa.me/554588040561">Falar com Vendedor</a>
+    </div>
+
+    <div class="card" style="border: 2px solid #ff4b2b;">
+      <img src="som.jpg" alt="Equipamentos de Som">
+      <h3>Setor de Som</h3>
+      <p>Caixas acústicas e equipamentos profissionais.</p>
+      <a class="btn btn-som" href="https://wa.me/5545999568283">WhatsApp do Som: (45) 99956-8283</a>
+    </div>
+
+  </div>
+</section>
+
+<section id="contato">
+  <h2>Endereço e Contato</h2>
+  <div class="contact-info">
+    <p> <strong>Localização:</strong> Rua Erechim, nº 1906 - Cascavel/PR</p>
+    <hr>
+    <p> <strong>Móveis em Geral:</strong> (45) 8804-0561</p>
+    <p> <strong>Som e Instrumentos:</strong> (45) 99956-8283</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 - Móveis Usados & Cia | Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
+
